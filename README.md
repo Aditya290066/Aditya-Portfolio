@@ -8,7 +8,7 @@ I'm a passionate software developer with hands-on experience in front-end and ba
 
 ## 🌐 Live Demo
 
-https://RohitMalyadri.github.io/Rohit-Portfolio/
+https://Aditya290066.github.io/Aditya-Portfolio/
 
 ## 🛠️ Technologies Used
 
@@ -28,7 +28,7 @@ https://RohitMalyadri.github.io/Rohit-Portfolio/
 To run this project locally:
 
 ```bash
-git clone https://github.com/your-username/portfolio.git
-cd portfolio
+git clone https://github.com/Aditya290066/Aditya-Portfolio.git
+cd Aditya-Portfolio
 npm install
-npm start
+npm run dev
